@@ -1,0 +1,8 @@
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/bin/Debug/net9.0/.msCoverageSourceRootsMapping_PropertyListingAPI.Tests
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/bin/Debug/net9.0/CoverletSourceRootsMapping_PropertyListingAPI.Tests
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/obj/Debug/net9.0/PropertyListingAPI.Tests.csproj.AssemblyReference.cache
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/obj/Debug/net9.0/MvcTestingAppManifest.json
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/obj/Debug/net9.0/PropertyListingAPI.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/obj/Debug/net9.0/PropertyListingAPI.Tests.AssemblyInfoInputs.cache
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/obj/Debug/net9.0/PropertyListingAPI.Tests.AssemblyInfo.cs
+/Users/sachinkapoor/Documents/PropertyListingApp/PropertyListingAPI.Tests/obj/Debug/net9.0/PropertyListingAPI.Tests.csproj.CoreCompileInputs.cache

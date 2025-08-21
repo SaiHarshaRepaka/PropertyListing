@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "97X3JgyShww=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\saire\\OneDrive\\Desktop\\Assessment\\PropertyListingApp\\PropertyListingAPI\\PropertyListingAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\saire\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.1\\microsoft.aspnetcore.openapi.9.0.1.nupkg.sha512",
+    "C:\\Users\\saire\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
